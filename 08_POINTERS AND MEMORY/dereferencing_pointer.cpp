@@ -16,4 +16,5 @@ int main () {
     //chnaging the value of number 
     *ptr = 75;
     cout << "Updated  Value : " << number << '\n'; // 75
+    return 0;
 }
