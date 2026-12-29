@@ -5,7 +5,7 @@ delete -> destroys the object and releases its allocated memory
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 int main() {
 

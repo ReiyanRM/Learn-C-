@@ -26,7 +26,7 @@ int main() {
 
     std::endl
         Ends the line and flushes the output stream.
-        '\\n' can also be used when a flush is not needed.
+        '\\n' can also be usingd when a flush is not needed.
 
     return 0
         Tells the operating system that the program finished

@@ -4,7 +4,7 @@ Base Class , Derived Class
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 // Base class
 class ElectronicDevice{

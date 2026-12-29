@@ -8,7 +8,7 @@ protected -> Accessible inside the class and derived classes
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 class VoltageSensor {
     private :

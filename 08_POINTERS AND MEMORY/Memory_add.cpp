@@ -5,7 +5,7 @@ Here the value is stored in a occupated memory
 
 */
 #include <iostream>
-use namespace std ;
+using namespace std ;
 
 int main () {
     int number = 25;

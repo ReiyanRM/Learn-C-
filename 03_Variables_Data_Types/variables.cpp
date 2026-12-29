@@ -63,7 +63,7 @@ int main() {
     >=  Greater than or equal to
     <=  Less than or equal to
 
-    OTHER USEFUL IDEAS
+    OTHER usingFUL IDEAS
 
     sizeof(variable) gives the object's size in bytes.
     const makes a variable read-only after initialization.

@@ -7,7 +7,7 @@ TWO types : 01. Compile time polymorphism 02. Runtime Polymorphism
 */
 
 #include <iostream>
-use namespace std ;
+using namespace std ;
 
 class Calculator {
     public : 

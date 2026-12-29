@@ -14,7 +14,7 @@ int main() {
         std::cout << "It is a cool day." << '\n';
     }
 
-    // A switch statement is useful when checking fixed choices.
+    // A switch statement is usingful when checking fixed choices.
     int option;
     std::cout << "\nChoose a mode (1 = Start, 2 = Stop): ";
     std::cin >> option;
@@ -38,11 +38,11 @@ int main() {
 
 /*
     if / else if / else
-        Use these when a program needs to make decisions based
+        using these when a program needs to make decisions based
         on conditions.
 
     switch
-        Useful when comparing one value against several fixed cases.
+        usingful when comparing one value against several fixed cases.
 
     break
         Exits the switch. Without it, execution can continue into

@@ -1,11 +1,11 @@
 /*
 Function Overiding happens when a dervided class provides the its own implementation of an inherited virtual function 
 
-Virtual Function -> Virtual functions are used to archive runtime polymorphism 
+Virtual Function -> Virtual functions are usingd to archive runtime polymorphism 
                 They allow C++ to select the correct override function at runtime when accessing an object through a base-class pointer or reference
 */
 #include <iostream>
-use namespace std;
+using namespace std;
 
 class Device {
     public : 

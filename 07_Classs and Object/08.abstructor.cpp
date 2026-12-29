@@ -4,7 +4,7 @@ Abstructor ->An abstructor class is a class that can not be instantiated directl
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 class SignalGenerator {
     public :

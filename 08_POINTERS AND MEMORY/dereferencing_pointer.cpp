@@ -3,7 +3,7 @@ Accessing the valu through the pointer
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 int main () {
 

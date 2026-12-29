@@ -4,7 +4,7 @@ It name must be same as the class name , and it has no retur type.
 */
 
 #include <iostream>
-use namespace std;
+using namespace std;
 
 class FPGA {
     public : 

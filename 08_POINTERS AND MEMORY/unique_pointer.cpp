@@ -7,7 +7,7 @@ unique_ptr -> provides exclusive ownership of an object
 
 #include <iostream>
 #include <memory>
-use namespace std;
+using namespace std;
 
 int main() {
 

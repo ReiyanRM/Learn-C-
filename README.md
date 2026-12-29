@@ -4,7 +4,7 @@ Welcome! 👋
 
 This repository is where I practise C++ from the beginning. I’m learning one concept at a time, writing small programs, making mistakes, fixing them, and building a stronger understanding of programming.
 
-The examples are intentionally simple. Some use everyday messages, while others use basic electrical and engineering ideas to make the concepts easier to connect with real life.
+The examples are intentionally simple. Some using everyday messages, while others using basic electrical and engineering ideas to make the concepts easier to connect with real life.
 
 ## What you'll learn
 
@@ -70,7 +70,7 @@ g++ 02_Logic_Gates/and_gate.cpp -o and_gate
 
 ## Important beginner notes
 
-- `int` is commonly used for whole numbers.
+- `int` is commonly usingd for whole numbers.
 - `float` and `double` store floating-point numbers; `double` generally offers more precision.
 - `char` stores one character, such as `'A'`.
 - `bool` stores `true` or `false`.
@@ -79,7 +79,7 @@ g++ 02_Logic_Gates/and_gate.cpp -o and_gate
 - `const` makes an object read-only after initialization.
 - `&&` and `||` are logical AND and OR.
 - `&`, `|`, and `^` are bitwise AND, OR, and XOR for integer operands. They are not interchangeable with logical operators.
-- `++x` increments before the expression is evaluated; `x++` increments after the current value is used.
+- `++x` increments before the expression is evaluated; `x++` increments after the current value is usingd.
 - A `do-while` loop always runs its body at least once.
 
 ## Learning plan
